@@ -11,4 +11,6 @@ tasks = [
 
 
 # Your code here
-
+def funcion(lista):
+    return lista["done"]==True
+print(list(filter(funcion,tasks	)))

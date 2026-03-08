@@ -6,5 +6,9 @@ incoming_ajax_data = [
     { "name": 'Bobby', "last_name": 'Mc birth' }
 ]
 
-# Your code here
-
+def format_person(person):
+    return person["name"] + " " + person["last_name"]
+def data_transformer(lista):
+    return list(map(format_person,lista))
+print(data_transformer(incoming_ajax_data))
+                

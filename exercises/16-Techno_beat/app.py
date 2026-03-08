@@ -1,3 +1,18 @@
+def lyrics_generator(lista):
+    lyrics=""
+    c=0
+    for i in lista:
+        if i==0:
+            lyrics=lyrics+"Boom "
+            c=0
+        elif i==1:
+            lyrics=lyrics+"Drop the bass "
+            c=c+1
+            if c==3:
+                lyrics=lyrics+"!!!Break the bass!!! "
+                c=0
+    return lyrics
+  
 
 
 # Your code above, nothing to change after this line
